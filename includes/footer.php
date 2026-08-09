@@ -19,7 +19,7 @@
                 </div>
                 <div class="col-md-3 text-md-end">
                     <p class="small text-light-emphasis mb-1">&copy; <?= date('Y'); ?> Pet Adoption</p>
-                    <p class="small text-light-emphasis mb-0">Dibuat untuk Project SMK RPL</p>
+                    <p class="small text-light-emphasis mb-0">Zaim Hanif Murtadlo | Pelajar SMK Antartika 1 Sidoarjo</p>
                 </div>
             </div>
         </div>
