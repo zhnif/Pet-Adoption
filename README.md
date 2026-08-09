@@ -108,7 +108,9 @@ The project may receive additional features, improvements, UI refinements, and b
 
 ## 📸 Preview
 
-Screenshots of the application can be added here as the project develops.
+<img width="1279" height="632" alt="image" src="https://github.com/user-attachments/assets/442180ed-8937-4398-a623-1f288fccb358" />
+<img width="1265" height="611" alt="image" src="https://github.com/user-attachments/assets/4ceafa7c-4113-4f5a-95e4-ac7d1036a31a" />
+
 
 ## 👨‍💻 Author
 
